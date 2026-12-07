@@ -59,6 +59,7 @@ CLAUDE.md
 # Personal interview-prep notes — must never be published
 fastflo_guide.md
 knowledge_doc.md
+HANDOFF.md
 
 # Training experiments (checkpoints + metadata) — never committed
 runs/
